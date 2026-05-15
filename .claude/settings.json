@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tvviewer": {
+      "command": "./TVViewer.app/Contents/MacOS/TVViewerMCP",
+      "args": []
+    }
+  }
+}
